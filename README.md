@@ -37,3 +37,10 @@ after testing.
 
 
 AI toools was used to understand each concepts and verify if each question was answered accurately
+
+
+
+
+
+
+https://github.com/knivesout10/DCIT-201-assignement2-22433352.php-Inheritance/blob/main/Question2/Smartphone.php
